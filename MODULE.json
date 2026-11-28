@@ -8,7 +8,6 @@
     "phpcs_severity": "7",
     "phpstan_level": "5",
     "php_versions": [
-        "8.1",
         "8.2",
         "8.3",
         "8.4"
@@ -23,5 +22,9 @@
     ],
     "components": [],
     "config": [],
-    "tests": []
+    "tests": {
+        "unit": 2,
+        "integration": 8,
+        "functional": 8
+    }
 }

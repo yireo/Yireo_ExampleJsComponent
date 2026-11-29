@@ -1,0 +1,12 @@
+<?php
+/** @var \Yireo\ExampleJsComponent\Block\Example $block */
+?>
+<script>
+    console.log(<?= /* @noEscape */ json_encode(
+        $block->getMessage(),
+        JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT
+    ) ?>);
+</script>
+<?php if (isset($hyvaCsp)): ?>
+    <?php $hyvaCsp->registerInlineScript() ?>
+<?php endif; ?>
